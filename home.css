@@ -1,0 +1,88 @@
+@font-face{font-family:"Lilita One";src:url(fonts/LilitaOne-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Nunito";src:url(fonts/Nunito.ttf) format("truetype");font-weight:200 1000;font-display:swap}
+html{scroll-behavior:smooth}
+body.home{overflow-x:hidden}
+.home h1,.home h2,.home h3,.brand,.sec-title,.num,.b{font-family:"Lilita One","Nunito",system-ui,sans-serif;font-weight:400;letter-spacing:.3px}
+.gold{color:var(--gold)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;
+background:rgba(11,8,32,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(124,107,255,.25)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:22px}
+.brand img{border-radius:10px}
+.nav nav{display:flex;align-items:center;gap:18px}
+.nav nav a{color:var(--lilac);text-decoration:none;font-weight:800;font-size:15px}
+.nav nav a:hover{color:#fff}
+.nav .nav-cta{color:#fff;background:var(--pink);padding:8px 16px;border-radius:999px;box-shadow:0 3px 0 #9C1C6C}
+
+/* hero */
+.hero{position:relative;max-width:1400px;margin:0 auto}
+.hero-art{display:block;width:100%;height:auto}
+.hero-text{text-align:center;padding:10px 20px 30px;max-width:760px;margin:0 auto}
+.hero-text h1{line-height:1.15;font-size:clamp(34px,6vw,56px);margin:6px 0 8px;color:#fff;text-shadow:0 4px 0 #2A1460}
+.hero-text p{font-size:18px;color:var(--text);margin:0 0 20px}
+
+/* store buttons */
+.store-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.store{display:inline-flex;flex-direction:column;align-items:flex-start;min-width:190px;padding:10px 22px;border-radius:16px;text-decoration:none;color:#fff;
+background:#000;border:2px solid rgba(255,255,255,.85);box-shadow:0 5px 0 rgba(0,0,0,.4);transition:transform .15s}
+.store:hover{transform:translateY(-2px)}
+.store.play{background:linear-gradient(#5BE27E,#1E9E47)}
+.store.soon{opacity:.75;border-style:dashed;cursor:default}
+.store.soon:hover{transform:none}
+.s-small{font-size:12px;font-weight:700;opacity:.9}
+.s-big{font-family:"Lilita One",sans-serif;font-size:22px;line-height:1.1}
+
+/* blob strip */
+.blob-strip{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:18px 12px;margin:10px 0}
+.b{display:inline-flex;align-items:center;justify-content:center;width:56px;height:52px;border-radius:48% 52% 46% 54%/55% 50% 50% 45%;color:#fff;font-size:17px;
+text-shadow:0 2px 0 rgba(0,0,0,.25);box-shadow:inset -6px -8px 0 rgba(0,0,0,.15),inset 6px 6px 0 rgba(255,255,255,.25);animation:wob 2.6s ease-in-out infinite}
+.b:nth-child(odd){animation-delay:-1.3s}
+.c2{background:#2EC4A6}.c4{background:#9B5CFF}.c8{background:#F5C518}.c16{background:#3D6BFF}.c32{background:#F04A3A}.c64{background:#52CC3A}
+.c128{background:#FF3FB4}.c256{background:#2CC8F0}.c512{background:#FFA41B}.c1024{background:#8F4BFF;font-size:15px}.c2048{background:#E02442;font-size:15px}
+@keyframes wob{0%,100%{transform:scale(1,1)}25%{transform:scale(1.08,.92)}50%{transform:scale(.95,1.05) translateY(-3px)}75%{transform:scale(1.03,.97)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+.wrap{max-width:1100px;margin:0 auto;padding:30px 20px}
+.sec-title{text-align:center;font-size:clamp(28px,4.5vw,40px);color:#fff;margin:20px 0 24px;text-shadow:0 3px 0 #2A1460}
+
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.feat{background:linear-gradient(#3A2C8C,#1A1347);border:2px solid var(--border);border-radius:24px;padding:22px;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.feat h3{font-size:22px;color:var(--gold);margin:12px 0 6px}
+.feat p{margin:0;color:var(--text)}
+.ficon{width:58px;height:54px;display:flex;align-items:center;justify-content:center;font-size:28px;border-radius:48% 52% 46% 54%/55% 50% 50% 45%;
+box-shadow:inset -5px -6px 0 rgba(0,0,0,.15),inset 5px 5px 0 rgba(255,255,255,.25)}
+.ficon.pink{background:#FF3FB4}.ficon.gold{background:#FFB020}.ficon.red{background:#E02442}.ficon.orange{background:#FF5B3D}.ficon.purple{background:#9B5CFF}.ficon.teal{background:#2EE6B8}
+
+/* screenshots */
+#screens{padding:30px 0}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(20px,calc((100vw - 1100px)/2)) 20px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.shots img{flex:0 0 auto;width:clamp(200px,24vw,260px);height:auto;border-radius:26px;scroll-snap-align:center;border:3px solid rgba(255,255,255,.12);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.hint{text-align:center;color:var(--lilac);font-size:14px;margin:4px 0 0}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.steps li{position:relative;background:rgba(46,36,112,.6);border:2px dashed var(--border);border-radius:24px;padding:26px 22px 22px}
+.num{position:absolute;top:-18px;left:20px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--pink);color:#fff;font-size:22px;box-shadow:4px 4px 0 var(--teal)}
+.steps h3{font-size:22px;color:#fff;margin:6px 0}
+.steps p{margin:0}
+
+/* cta */
+.cta{text-align:center;margin:30px auto;background:radial-gradient(ellipse at 50% 0%,#5B2BA8 0%,#2E2470 60%,#1A1347 100%);border:2px solid var(--border);border-radius:32px;max-width:900px;padding:40px 20px;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.cta-icon{border-radius:28px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.cta h2{font-size:clamp(30px,5vw,44px);color:#fff;margin:16px 0 4px}
+.cta p{color:var(--lilac);margin:0 0 22px}
+
+/* footer */
+.site-foot{text-align:center;padding:30px 20px 40px;color:var(--lilac);font-size:14px}
+.foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-bottom:10px}
+.foot-links a{color:var(--teal);font-weight:800;text-decoration:none}
+
+@media (max-width:640px){
+  .nav nav a:not(.nav-cta){display:none}
+  .hero-text p{font-size:16px}
+  .b{width:44px;height:41px;font-size:14px}.c1024,.c2048{font-size:12px}
+}
+html{background:var(--deep)}
+body.home{background:radial-gradient(ellipse at 50% 0%,#2B1D6E 0%,var(--bg) 40%,var(--deep) 100%);min-height:100vh}

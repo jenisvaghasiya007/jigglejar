@@ -1,15 +1,98 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jiggle Jar: Jelly Merge 2048</title>
-<meta name="description" content="Jiggle Jar: Jelly Merge 2048 - fling squishy jelly blobs into a jar, merge equal numbers and reach 2048 and beyond.">
-<link rel="stylesheet" href="style.css"></head>
-<body><main style="text-align:center">
-<div class="logo">JIGGLE JAR</div>
-<div class="sub">Jelly Merge 2048</div>
-<div class="card" style="text-align:left">
-<p>Fling squishy jelly blobs into the jar. When two equal numbers touch they merge into a bigger, wobblier blob. Chain combos, collect every blob from 2 to 8192 and keep the jar from overflowing!</p>
-</div>
-<div class="btns"><a href="privacy-policy.html">Privacy Policy</a><a class="alt" href="terms.html">Terms of Service</a></div>
-<p class="muted">Contact: <a href="mailto:dhartivaghasiya073@gmail.com">dhartivaghasiya073@gmail.com</a></p>
-<footer>&copy; 2026 Dharti Vaghasiya</footer>
-</main></body></html>
+<meta name="description" content="Jiggle Jar: Jelly Merge 2048. Flick squishy jelly blobs into the jar, merge equal numbers, chain juicy combos and reach 2048 and beyond.">
+<link rel="canonical" href="https://jigglejar.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jigglejar.com/">
+<meta property="og:title" content="Jiggle Jar: Jelly Merge 2048">
+<meta property="og:description" content="Flick, squish and merge wobbly jelly blobs. Reach 2048 and beyond!">
+<meta property="og:image" content="https://jigglejar.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#160F3B">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="home">
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="40" height="40">Jiggle Jar</a>
+  <nav><a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How to play</a><a class="nav-cta" href="#download">Get it</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-art" src="img/hero.jpg" alt="Jiggle Jar: Jelly Merge 2048. Squish. Merge. Jiggle!" width="2400" height="1029">
+  <div class="hero-text">
+    <h1>The <span class="gold">wobbliest</span> merge puzzle in the jar</h1>
+    <p>Flick squishy jelly blobs into the jar, match equal numbers, and grow them all the way to <b>2048</b> and beyond.</p>
+    <div class="store-btns">
+      <a class="store play" href="https://play.google.com/store/apps/details?id=com.dhartivaghasiya.jigglejar" target="_blank" rel="noopener"><span class="s-small">Get it on</span><span class="s-big">Google Play</span></a>
+      <span class="store apple soon"><span class="s-small">Coming soon on the</span><span class="s-big">App Store</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="blob-strip" aria-hidden="true">
+  <span class="b c2">2</span><span class="b c4">4</span><span class="b c8">8</span><span class="b c16">16</span><span class="b c32">32</span><span class="b c64">64</span><span class="b c128">128</span><span class="b c256">256</span><span class="b c512">512</span><span class="b c1024">1024</span><span class="b c2048">2048</span>
+</section>
+
+<section id="features" class="wrap">
+  <h2 class="sec-title">Why you'll love it</h2>
+  <div class="features">
+    <article class="feat"><div class="ficon pink">💧</div><h3>Super squishy physics</h3><p>Every blob wobbles, bounces and squishes. Flick them in and watch the jar jiggle.</p></article>
+    <article class="feat"><div class="ficon gold">⚡</div><h3>Juicy combos</h3><p>Line up chain merges and watch them pop one after another for huge scores.</p></article>
+    <article class="feat"><div class="ficon red">🏆</div><h3>Reach 2048 and beyond</h3><p>Grow blobs from a tiny 2 all the way to 2048, 4096 and the legendary 8192.</p></article>
+    <article class="feat"><div class="ficon orange">💣</div><h3>Fun power-ups</h3><p>Hammer, Bomb and Shake get you out of a tight spot when the jar is nearly full.</p></article>
+    <article class="feat"><div class="ficon purple">📖</div><h3>Collect all 13 blobs</h3><p>Fill your collection from the tiny Droplet to the mighty Mega Melt.</p></article>
+    <article class="feat"><div class="ficon teal">🎁</div><h3>Daily gifts and goals</h3><p>Come back for streak rewards, smash milestone goals and earn coins.</p></article>
+  </div>
+</section>
+
+<section id="screens">
+  <h2 class="sec-title">Take a peek inside the jar</h2>
+  <div class="shots" tabindex="0" aria-label="Game screenshots">
+    <img src="img/shots/01_squish_merge.jpg" alt="Flick, squish and merge jelly blobs" width="506" height="1100">
+    <img src="img/shots/02_combos.jpg" alt="Chain juicy combos" width="506" height="1100">
+    <img src="img/shots/03_reach_2048.jpg" alt="Reach 2048 and beyond" width="506" height="1100">
+    <img loading="lazy" src="img/shots/04_power_ups.jpg" alt="Hammer, Bomb and Shake power-ups" width="506" height="1100">
+    <img loading="lazy" src="img/shots/05_goals.jpg" alt="Smash goals and win coins" width="506" height="1100">
+    <img loading="lazy" src="img/shots/06_home.jpg" alt="Poke your jelly pal on the home screen" width="506" height="1100">
+    <img loading="lazy" src="img/shots/07_collection.jpg" alt="Collect all 13 blobs" width="506" height="1100">
+    <img loading="lazy" src="img/shots/08_daily_gift.jpg" alt="Daily gifts and streaks" width="506" height="1100">
+    <img loading="lazy" src="img/shots/09_milestones.jpg" alt="Milestone rewards" width="506" height="1100">
+  </div>
+  <p class="hint">Swipe or scroll for more →</p>
+</section>
+
+<section id="how" class="wrap">
+  <h2 class="sec-title">How to play</h2>
+  <ol class="steps">
+    <li><span class="num">1</span><h3>Aim and flick</h3><p>Drag to aim and let go to send a jelly blob into the jar.</p></li>
+    <li><span class="num">2</span><h3>Match to merge</h3><p>When two blobs with the same number touch, they merge into one bigger, wobblier blob.</p></li>
+    <li><span class="num">3</span><h3>Don't overflow</h3><p>Keep the blobs below the red line. Use power-ups when things get crowded.</p></li>
+  </ol>
+</section>
+
+<section id="download" class="wrap cta">
+  <img src="img/icon.png" alt="Jiggle Jar app icon" width="120" height="120" class="cta-icon">
+  <h2>Ready to get jiggly?</h2>
+  <p>Free to play on iPhone, iPad, Mac and Android.</p>
+  <div class="store-btns">
+    <a class="store play" href="https://play.google.com/store/apps/details?id=com.dhartivaghasiya.jigglejar" target="_blank" rel="noopener"><span class="s-small">Get it on</span><span class="s-big">Google Play</span></a>
+    <span class="store apple soon"><span class="s-small">Coming soon on the</span><span class="s-big">App Store</span></span>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="foot-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:dhartivaghasiya073@gmail.com">Contact &amp; Support</a></div>
+  <p>&copy; 2026 Dharti Vaghasiya. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
