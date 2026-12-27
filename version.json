@@ -1,6 +1,8 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.3",
   "minimum": "1.0.0",
+  "ios_build": 14,
+  "android_build": 0,
   "notes": {
     "en": "Bug fixes and smoother jelly!",
     "es": "¡Correcciones y gelatina más suave!"
